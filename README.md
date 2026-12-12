@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 - 🔭 Full Stack Developer, currently working on backend services at Criteo (Grenoble), plus small hobby projects
-- 👯 Always open to collaborate on projects, especially if it relates to cryptography or physics (or quantum computing)  ; )
+- 👯 Always happy to collaborate, even on small toy projects to learn something new, especially around cryptography, physics or quantum computing ;)
 - 🌐 Website: [nicolasbeaudouin.com](https://nicolasbeaudouin.com)
 - 📫 How to reach me: website, discord, email : pro /the_weird_a/ nicolasbeaudouin.com
 

@@ -15,9 +15,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🔭 Working at Criteo and having hobbies projects on DLTs/Blockchain
-- 🌱 I’m currently ~~improving my Rust,~~ focused on work and learning C# along the way.
-- 👯 Although I am not looking for a job, I am still open to collaborate on projects ; )
+- 🔭 Full Stack Developer, currently working on backend services at Criteo (Grenoble), plus small hobby projects
+- 👯 Always open to collaborate on projects, especially if it relates to cryptography or physics (or quantum computing)  ; )
+- 🌐 Website: [nicolasbeaudouin.com](https://nicolasbeaudouin.com)
 - 📫 How to reach me: website, discord, email : pro /the_weird_a/ nicolasbeaudouin.com
 
 ## Some of my skills 
@@ -26,10 +26,13 @@ Here are some ideas to get you started:
 [![My Skills](https://skillicons.dev/icons?i=ts,html,css,react,astro)](https://skillicons.dev)...
 
 ### Backend / Blockchains / SQL
-[![My Skills](https://skillicons.dev/icons?i=rust,haskell,py,c,cpp,go,solidity,postgres)](https://skillicons.dev)...
+[![My Skills](https://skillicons.dev/icons?i=py,cs,rust,haskell,c)](https://skillicons.dev)...
+
+### Data / DevOps
+[![Data and DevOps](https://skillicons.dev/icons?i=postgres,docker,aws,githubactions,prometheus,grafana)](https://skillicons.dev)
 
 ## Hobbies 
-- 🪁 Fpv drone
 - 📸 Photography / Filmaking - not much anymore though
-- 🏔️ Outside world is fun once in a while
+- 🏔️ Outside world is fun
+- 🪂 Paragliding, Fpv drone
 - 📚 Learning, improving fundamentals, critical thinking

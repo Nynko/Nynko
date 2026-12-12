@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 ### Frontend
 [![My Skills](https://skillicons.dev/icons?i=ts,html,css,react,astro)](https://skillicons.dev)...
 
-### Backend / Blockchains / SQL
+### Backend
 [![My Skills](https://skillicons.dev/icons?i=py,cs,rust,haskell,c)](https://skillicons.dev)...
 
 ### Data / DevOps
